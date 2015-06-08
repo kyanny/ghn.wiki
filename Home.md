@@ -13,6 +13,8 @@ It adds new git tag, push commits and tags, then release newer version of gem at
 template
 
 ```
+Release v0.0.0: blah blah blah #0
+
 ChangeLog:
 
 * New Features:
