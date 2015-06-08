@@ -18,10 +18,10 @@ Release v0.0.0: blah blah blah #0
 ChangeLog:
 
 * New Features:
-  * blah blah blah
+  * blah blah blah by @me
 * Deleted Features:
-  * blah blah blah
+  * blah blah blah by @you
 * Bugfixes:
-  * blah blah blah
-Thank you very much for [Contributors](https://github.com/kyanny/ghn/blob/master/CONTRIBUTORS.md)!
+  * blah blah blah by @who
+
 ```
